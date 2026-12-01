@@ -1,0 +1,218 @@
+import type { Exam } from '../../types/quiz';
+
+export const exam08: Exam = {
+  id: 'de-08',
+  number: 8,
+  title: 'Đề kiểm tra học kì 1 – Đề 8',
+  subtitle: 'Môn Toán – Lớp 4 (Bộ sách Kết nối tri thức)',
+  bookSeries: 'Kết nối tri thức',
+  durationMinutes: 40,
+  topics: ['Đọc số & Hàng lớp', 'Tính chất phân phối', 'Phép nhân hai chữ số', 'Tổng – Hiệu chuyển gạo', 'Đường thẳng song song & vuông góc'],
+  questions: [
+    {
+      id: 'de8-tn-1',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 1',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: 'Số 62 570 300 được đọc là:',
+      options: [
+        { key: 'A', text: 'Sáu trăm hai mươi lăm triệu bảy mươi nghìn ba trăm.' },
+        { key: 'B', text: 'Sáu hai triệu năm bảy nghìn ba trăm.' },
+        { key: 'C', text: 'Sáu mươi hai triệu năm trăm bảy mươi nghìn ba trăm.' },
+        { key: 'D', text: 'Sáu hai triệu năm trăm bảy mươi nghìn ba trăm.' },
+      ],
+      correctOption: 'C',
+      solutionSteps: [
+        '62 570 300 đọc là: Sáu mươi hai triệu năm trăm bảy mươi nghìn ba trăm. Chọn C.',
+      ],
+    },
+    {
+      id: 'de8-tn-2',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 2',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: 'Trong số 34 652 471, chữ số 3 thuộc hàng nào? Lớp nào?',
+      options: [
+        { key: 'A', text: 'Hàng trăm, lớp đơn vị' },
+        { key: 'B', text: 'Hàng nghìn, lớp nghìn' },
+        { key: 'C', text: 'Hàng trăm nghìn, lớp nghìn' },
+        { key: 'D', text: 'Hàng chục triệu, lớp triệu' },
+      ],
+      correctOption: 'D',
+      solutionSteps: [
+        'Lớp triệu gồm 34 nên chữ số 3 thuộc hàng chục triệu, lớp triệu. Chọn D.',
+      ],
+    },
+    {
+      id: 'de8-tn-3',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 3',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: 'Năm 1700 thuộc thế kỉ nào:',
+      options: [
+        { key: 'A', text: 'XVII' },
+        { key: 'B', text: 'XVIII' },
+        { key: 'C', text: 'XIX' },
+        { key: 'D', text: 'XX' },
+      ],
+      correctOption: 'A',
+      solutionSteps: [
+        'Từ năm 1601 đến năm 1700 thuộc thế kỉ XVII (17). Chọn A.',
+      ],
+    },
+    {
+      id: 'de8-tn-4',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 4',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: '86 phút = …… giờ …… phút',
+      options: [
+        { key: 'A', text: '1 giờ 6 phút' },
+        { key: 'B', text: '1 giờ 16 phút' },
+        { key: 'C', text: '1 giờ 26 phút' },
+        { key: 'D', text: '1 giờ 36 phút' },
+      ],
+      correctOption: 'C',
+      solutionSteps: [
+        '86 phút = 60 phút + 26 phút = 1 giờ 26 phút. Chọn C.',
+      ],
+    },
+    {
+      id: 'de8-tn-5',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 5',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: 'Tổng của hai số là 456. Số lớn hơn số bé 24 đơn vị. Tìm số bé.',
+      options: [
+        { key: 'A', text: '240' },
+        { key: 'B', text: '216' },
+        { key: 'C', text: '256' },
+        { key: 'D', text: '267' },
+      ],
+      correctOption: 'B',
+      solutionSteps: [
+        'Số bé là: (456 − 24) : 2 = 216. Chọn B.',
+      ],
+    },
+    {
+      id: 'de8-tn-6',
+      part: 'trac-nghiem',
+      numberLabel: 'Câu 6',
+      kind: 'multiple-choice',
+      points: 0.5,
+      prompt: 'Giá trị của biểu thức 2023 × 15 − 2023 × 6 + 2023 là:',
+      options: [
+        { key: 'A', text: '20 230' },
+        { key: 'B', text: '202 300' },
+        { key: 'C', text: '40 460' },
+        { key: 'D', text: '18 207' },
+      ],
+      correctOption: 'A',
+      solutionSteps: [
+        '2023 × 15 − 2023 × 6 + 2023 × 1 = 2023 × (15 − 6 + 1) = 2023 × 10 = 20 230. Chọn A.',
+      ],
+    },
+    {
+      id: 'de8-tl-1',
+      part: 'tu-luan',
+      numberLabel: 'Câu 1 (Tự luận)',
+      kind: 'arithmetic-group',
+      points: 2.0,
+      prompt: 'Đặt tính rồi tính:',
+      items: [
+        { id: 'a', label: 'a)', expression: '121 948 + 380 505', quotient: 502453 },
+        { id: 'b', label: 'b)', expression: '305 714 − 251 806', quotient: 53908 },
+        { id: 'c', label: 'c)', expression: '3 125 × 13', quotient: 40625 },
+        { id: 'd', label: 'd)', expression: '17 138 : 41', quotient: 418, isDivision: true, remainder: 0 },
+      ],
+      solutionSteps: [
+        '121 948 + 380 505 = 502 453',
+        '305 714 − 251 806 = 53 908',
+        '3 125 × 13 = 40 625',
+        '17 138 : 41 = 418',
+      ],
+    },
+    {
+      id: 'de8-tl-2',
+      part: 'tu-luan',
+      numberLabel: 'Câu 2 (Tự luận)',
+      kind: 'fill-blank-group',
+      points: 1.0,
+      prompt: 'Điền số thích hợp vào chỗ chấm:',
+      items: [
+        {
+          id: 'a',
+          label: 'a)',
+          parts: ['26 m² 5 dm² = ', { blankId: 'a1', width: 'md' }, ' dm²'],
+          answers: { a1: ['2605'] },
+        },
+        {
+          id: 'b',
+          label: 'b)',
+          parts: ['380 000 cm² = ', { blankId: 'b1', width: 'md' }, ' m²'],
+          answers: { b1: ['38'] },
+        },
+      ],
+      solutionSteps: [
+        'a) 26 m² 5 dm² = 2 600 + 5 = 2 605 dm².',
+        'b) 380 000 cm² = 38 m².',
+      ],
+    },
+    {
+      id: 'de8-tl-3',
+      part: 'tu-luan',
+      numberLabel: 'Câu 3 (Tự luận)',
+      kind: 'word-problem',
+      points: 2.0,
+      prompt:
+        'Hai xe chở tất cả 56 780 kg gạo. Biết nếu xe thứ nhất chuyển cho xe thứ hai 120 kg gạo thì hai xe chở số gạo bằng nhau. Hỏi mỗi xe chở bao nhiêu ki-lô-gam gạo?',
+      fields: [
+        { id: 'xe1', label: 'Xe thứ nhất chở', unit: 'kg', acceptedAnswers: ['28510'] },
+        { id: 'xe2', label: 'Xe thứ hai chở', unit: 'kg', acceptedAnswers: ['28270'] },
+      ],
+      solutionSteps: [
+        'Lúc đầu xe thứ nhất chở nhiều hơn xe thứ hai số ki-lô-gam gạo là: 120 × 2 = 240 (kg).',
+        'Xe thứ nhất chở số ki-lô-gam gạo là: (56 780 + 240) : 2 = 28 510 (kg).',
+        'Xe thứ hai chở số ki-lô-gam gạo là: 56 780 − 28 510 = 28 270 (kg).',
+      ],
+    },
+    {
+      id: 'de8-tl-4',
+      part: 'tu-luan',
+      numberLabel: 'Câu 4 (Tự luận)',
+      kind: 'fill-blank-group',
+      points: 2.0,
+      prompt: 'Quan sát hình vẽ và viết tiếp vào chỗ trống (ví dụ: MN và DC):',
+      illustrationId: 'de8-tl-4',
+      items: [
+        {
+          id: 'para',
+          matchMode: 'token-set',
+          parts: [
+            'Đường thẳng AB song song với các đường thẳng ',
+            { blankId: 'p1', width: 'lg', placeholder: 'VD: MN và DC' },
+          ],
+          answers: { p1: ['MN và DC'] },
+        },
+        {
+          id: 'perp',
+          matchMode: 'token-set',
+          parts: [
+            'Đường thẳng MN vuông góc với đường thẳng ',
+            { blankId: 'p2', width: 'lg', placeholder: 'VD: AD và BC' },
+          ],
+          answers: { p2: ['AD và BC'] },
+        },
+      ],
+      solutionSteps: [
+        'Đường thẳng AB song song với các đường thẳng MN và DC (hay CD).',
+        'Đường thẳng MN vuông góc với đường thẳng AD và BC.',
+      ],
+    },
+  ],
+};
